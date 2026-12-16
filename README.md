@@ -20,6 +20,10 @@ readable Python, with notes and tests for each one.
 | `bioseq.phylo` | UPGMA trees in Newick format |
 | `bioseq.cli` | `python -m bioseq file.fasta` summary table |
 
+## Study notes
+
+Short notes for each topic live in [notes/](notes/README.md), with a [glossary](notes/glossary.md).
+
 ## Quick start
 
 ```bash
