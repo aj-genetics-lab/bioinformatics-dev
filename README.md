@@ -34,3 +34,21 @@ from bioseq import gc_content, needleman_wunsch, reverse_complement
 reverse_complement("AAACG")                  # 'CGTTT'
 needleman_wunsch("GATTACA", "GCATGCU").score
 ```
+
+## Repository layout
+
+```text
+src/bioseq/        the package
+tests/             one test file per module
+notes/             study notes and glossary
+data/examples/     made-up toy sequences
+```
+
+## Roadmap
+
+- [x] FASTA, composition, strand operations
+- [x] Distances, global and local alignment
+- [x] Motif search and UPGMA trees
+- [ ] FASTQ quality statistics
+- [ ] Multiple sequence alignment basics
+- [ ] Notebook walkthroughs with plots
