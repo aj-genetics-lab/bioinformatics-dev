@@ -52,3 +52,12 @@ data/examples/     made-up toy sequences
 - [ ] FASTQ quality statistics
 - [ ] Multiple sequence alignment basics
 - [ ] Notebook walkthroughs with plots
+
+## Tests
+
+`pytest` runs **24 tests** and `ruff check .` checks style; GitHub Actions runs both on every
+push. See [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request.
+
+## License
+
+[Apache 2.0](LICENSE)
