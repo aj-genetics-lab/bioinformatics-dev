@@ -6,3 +6,16 @@
 
 Learning computational biology and DNA sequence analysis by writing the core algorithms in plain,
 readable Python, with notes and tests for each one.
+
+## What is inside
+
+| Module | Topic |
+| --- | --- |
+| `bioseq.fasta` | Read and write FASTA files |
+| `bioseq.composition` | Base counts, GC content, GC skew, k-mers, sliding windows |
+| `bioseq.transforms` | Complement, reverse complement, transcription |
+| `bioseq.distance` | Hamming, edit distance, p-distance |
+| `bioseq.alignment` | Needleman-Wunsch (global), Smith-Waterman (local), identity |
+| `bioseq.motifs` | Exact and approximate pattern search, frequent k-mers |
+| `bioseq.phylo` | UPGMA trees in Newick format |
+| `bioseq.cli` | `python -m bioseq file.fasta` summary table |
