@@ -19,3 +19,18 @@ readable Python, with notes and tests for each one.
 | `bioseq.motifs` | Exact and approximate pattern search, frequent k-mers |
 | `bioseq.phylo` | UPGMA trees in Newick format |
 | `bioseq.cli` | `python -m bioseq file.fasta` summary table |
+
+## Quick start
+
+```bash
+git clone https://github.com/aj-genetics-lab/bioinformatics-dev.git
+cd bioinformatics-dev
+pip install -e ".[dev]"
+python -m bioseq data/examples/toy.fasta
+```
+
+```python
+from bioseq import gc_content, needleman_wunsch, reverse_complement
+reverse_complement("AAACG")                  # 'CGTTT'
+needleman_wunsch("GATTACA", "GCATGCU").score
+```
