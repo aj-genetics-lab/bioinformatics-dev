@@ -1,0 +1,7 @@
+; Made-up sequences for exercises. They do not come from any real organism.
+>toy_1 random sequence A
+ATGCGTACGTTAGCCGATCGATCGGCTAGCTAGGCTAACGTTAGC
+>toy_2 random sequence B
+ATGCGTACGTTAGCCGTTCGATCGGCTAGCTAGGCAAACGTTAGC
+>toy_3 random sequence C
+TTGCGAACGATAGCCGTTCGTTCGGCAAGCTTGGCAAACGATAGC
